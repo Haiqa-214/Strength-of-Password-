@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Password strength</title>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <input type="text" placeholder="Enter Your Name" id="name" />
+        <div>
+          <input
+            type="password"
+            placeholder="Enter Password "
+            id="password"
+            required
+          />
+        </div>
+        <div>
+          <p id="message">Password is <span id="strength"></span></p>
+        </div>
+        <br />
+
+        <button type="submit" id="submitBtn">Submit</button>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
